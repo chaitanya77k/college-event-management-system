@@ -1,0 +1,16 @@
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.card {
+    border-radius: 15px;
+}
+
+.btn {
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+input, select {
+    border-radius: 10px !important;
+}
